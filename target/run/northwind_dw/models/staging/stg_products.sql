@@ -12,7 +12,7 @@
     reorder_level,
     target_level,
     quantity_per_unit,
-    discontinued = 1,
+    discontinued = 1                                  as discontinued,
     minimum_reorder_quantity,
     case when category = 'Dairy' then 'Dairy products'
          else category end                              as category,
